@@ -9,14 +9,15 @@ venv/
 # Env / local
 backend/.env
 *.db
+*.db-*
 *.log
 
 # Node / React
 frontend/node_modules/
 frontend/dist/
+frontend/.npm-cache/
 frontend/.env
 
 # OS
 .DS_Store
 Thumbs.db
-
