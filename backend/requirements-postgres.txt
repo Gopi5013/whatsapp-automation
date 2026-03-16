@@ -1,0 +1,4 @@
+# Use this only when you run PostgreSQL locally with Python < 3.13,
+# or when you have MSVC Build Tools installed (Windows) for Python 3.13.
+asyncpg==0.29.0
+greenlet==3.0.3
